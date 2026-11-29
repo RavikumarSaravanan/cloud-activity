@@ -25,9 +25,9 @@ app = Flask(__name__)
 # CONFIG - fill these in (leave "" or None if you don't know yet)
 # --------------------------------------------------------------------------- #
 CONFIG = {
-    "student": "RAVIKUMAR S (8208E23ITR095)",
+    "student": "RAVIKUMAR S ( 8208E23ITR095 )",
     "aws_url": "http://16.170.206.226:8080",    # your EC2 site
-    "render_url": "",                           # e.g. "https://cloud-activity.onrender.com"
+    "render_url": "https://cloud-activity.onrender.com",                           # e.g. "https://cloud-activity.onrender.com"
     "ec2_type": "t3.micro",                     # the instance type you launched
     "aws_region": "",                           # leave blank: the EC2 copy reads it itself
     "render_region": "Singapore",               # the region you pick on Render
